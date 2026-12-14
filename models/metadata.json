@@ -1,0 +1,92 @@
+{
+  "best_model": "Extra Trees",
+  "threshold": 0.52,
+  "medium_threshold": 0.26,
+  "test_metrics_tuned": {
+    "accuracy": 0.8274,
+    "precision": 0.132,
+    "recall": 0.44,
+    "f1": 0.2031,
+    "roc_auc": 0.7229,
+    "pr_auc": 0.1817
+  },
+  "categories": {
+    "region": [
+      "Metro",
+      "Rural",
+      "Tier 1",
+      "Tier 2"
+    ],
+    "employment_type": [
+      "Gig/Contract",
+      "Salaried",
+      "Self-Employed",
+      "Student",
+      "Unemployed"
+    ],
+    "app_plan": [
+      "Basic",
+      "Plus",
+      "Premium"
+    ],
+    "risk_segment": [
+      "High",
+      "Low",
+      "Medium"
+    ]
+  },
+  "numeric_defaults": {
+    "age": 36.0,
+    "annual_income_inr": 52124.0,
+    "account_tenure_months": 37.0,
+    "monthly_transactions": 7.0,
+    "monthly_spend_inr": 707.52,
+    "average_balance_inr": 7431.65,
+    "failed_payments_6m": 0.0,
+    "support_tickets_6m": 0.0,
+    "days_since_last_login": 9.0
+  },
+  "numeric_ranges": {
+    "age": [
+      18.0,
+      75.0
+    ],
+    "annual_income_inr": [
+      12000.0,
+      129908.0
+    ],
+    "account_tenure_months": [
+      1.0,
+      72.0
+    ],
+    "monthly_transactions": [
+      0.0,
+      29.0
+    ],
+    "monthly_spend_inr": [
+      42.73,
+      1681.7224999999999
+    ],
+    "average_balance_inr": [
+      993.22,
+      18853.176249999997
+    ],
+    "failed_payments_6m": [
+      0.0,
+      7.0
+    ],
+    "support_tickets_6m": [
+      0.0,
+      9.0
+    ],
+    "days_since_last_login": [
+      0.0,
+      999.0
+    ]
+  },
+  "risk_band_counts": {
+    "High": 16930,
+    "Medium": 60572,
+    "Low": 22498
+  }
+}

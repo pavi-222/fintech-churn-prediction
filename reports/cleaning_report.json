@@ -1,0 +1,126 @@
+{
+  "raw_shape": [
+    100000,
+    17
+  ],
+  "missing_before": {
+    "employment_type": 2540,
+    "annual_income_inr": 4555,
+    "app_plan": 1209,
+    "monthly_spend_inr": 3503,
+    "average_balance_inr": 4045,
+    "failed_payments_6m": 2063,
+    "days_since_last_login": 2386
+  },
+  "exact_duplicate_rows_removed": 0,
+  "duplicate_customer_ids_removed": 0,
+  "rows_dropped_invalid_target": 0,
+  "invalid_values_set_to_missing": {
+    "age": 150
+  },
+  "imputation": {
+    "age": "150 filled with median",
+    "annual_income_inr": "4555 filled with median",
+    "monthly_spend_inr": "3503 filled with median",
+    "average_balance_inr": "4045 filled with median",
+    "failed_payments_6m": "2063 filled with median",
+    "days_since_last_login": "2386 filled with median",
+    "employment_type": "2540 filled with mode",
+    "app_plan": "1209 filled with mode"
+  },
+  "outliers_iqr": {
+    "age": {
+      "count": 475,
+      "pct": 0.47,
+      "lower": 8.0,
+      "upper": 64.0,
+      "action": "kept"
+    },
+    "annual_income_inr": {
+      "count": 4646,
+      "pct": 4.65,
+      "lower": -19308.0,
+      "upper": 129908.0,
+      "action": "capped"
+    },
+    "account_tenure_months": {
+      "count": 0,
+      "pct": 0.0,
+      "lower": -36.0,
+      "upper": 108.0,
+      "action": "kept"
+    },
+    "monthly_transactions": {
+      "count": 1110,
+      "pct": 1.11,
+      "lower": 0.0,
+      "upper": 16.0,
+      "action": "kept"
+    },
+    "monthly_spend_inr": {
+      "count": 2920,
+      "pct": 2.92,
+      "lower": -170.4,
+      "upper": 1681.72,
+      "action": "capped"
+    },
+    "average_balance_inr": {
+      "count": 6293,
+      "pct": 6.29,
+      "lower": -2891.21,
+      "upper": 18853.18,
+      "action": "capped"
+    },
+    "failed_payments_6m": {
+      "count": 1854,
+      "pct": 1.85,
+      "lower": -1.5,
+      "upper": 2.5,
+      "action": "kept"
+    },
+    "support_tickets_6m": {
+      "count": 3043,
+      "pct": 3.04,
+      "lower": -1.5,
+      "upper": 2.5,
+      "action": "kept"
+    },
+    "days_since_last_login": {
+      "count": 2934,
+      "pct": 2.93,
+      "lower": -7.5,
+      "upper": 28.5,
+      "action": "kept"
+    }
+  },
+  "final_shape": [
+    100000,
+    17
+  ],
+  "churn_rate_pct": 5.0,
+  "category_values": {
+    "region": [
+      "Metro",
+      "Rural",
+      "Tier 1",
+      "Tier 2"
+    ],
+    "employment_type": [
+      "Gig/Contract",
+      "Salaried",
+      "Self-Employed",
+      "Student",
+      "Unemployed"
+    ],
+    "app_plan": [
+      "Basic",
+      "Plus",
+      "Premium"
+    ],
+    "risk_segment": [
+      "High",
+      "Low",
+      "Medium"
+    ]
+  }
+}
