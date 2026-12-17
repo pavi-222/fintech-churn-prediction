@@ -288,5 +288,5 @@ The app opens at `http://localhost:8501`.
 
 ## 👩‍💻 Author
 
-**Pavithira S.**, B.Tech Computer Science Engineering, Kalasalingam University
+**Pavithira S.**
 GitHub: [@pavi-222](https://github.com/pavi-222)
